@@ -15,7 +15,7 @@ const MAX_OBITS = 500;
 let tail = Promise.resolve();
 function enqueue(job) {
   const run = tail.then(job);
-  tail = run.catch((error) => console.error('Tabituary:', error));
+  tail = run.catch((error) => console.error('The Daily Tabituary:', error));
   return run;
 }
 
@@ -130,7 +130,7 @@ async function makeRounds() {
     try {
       await bury(record);
     } catch (error) {
-      console.error('Tabituary: burial postponed.', error);
+      console.error('The Daily Tabituary: burial postponed.', error);
     }
   }
 }

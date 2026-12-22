@@ -1,8 +1,8 @@
-<p align="center"><img src="assets/logo-mark.png" width="150" alt="Tabituary logo: a gravestone with crossed-out eyes and a red rose"></p>
+<p align="center"><img src="assets/logo-mark.png" width="150" alt="The Daily Tabituary logo: a gravestone with crossed-out eyes and a red rose"></p>
 
-<h1 align="center">Tabituary</h1>
+<h1 align="center">The Daily Tabituary</h1>
 
-<p align="center">A Chrome extension that closes the tabs you forgot about<br>and gives each one a funny obituary in <b>The Daily Tabituary</b>.</p>
+<p align="center">A Chrome extension that closes the tabs you forgot about<br>and gives each one a funny obituary in a vintage newspaper.</p>
 
 ![A front page of The Daily Tabituary. The lead story reads "Video dies before anyone skips the ad".](docs/front-page.png)
 
@@ -19,9 +19,9 @@ It never closes pinned tabs, tabs playing audio, or the active tab.
 
 ## Install
 
-Tabituary is not in the browser stores yet. To install it from here:
+The Daily Tabituary is not in the browser stores yet. To install it from here:
 
-1. Download `tabituary-1.0.0.zip` from the [latest release](https://github.com/regexbaba/tabituary/releases/latest) and unzip it somewhere permanent. The browser runs the extension from that folder.
+1. Download `the-daily-tabituary-1.0.1.zip` from the [latest release](https://github.com/regexbaba/the-daily-tabituary/releases/latest) and unzip it somewhere permanent. The browser runs the extension from that folder.
 2. Open `chrome://extensions` (or `edge://extensions`) and turn on **Developer mode**.
 3. Click **Load unpacked** and choose the unzipped folder that contains `manifest.json`.
 
@@ -47,7 +47,7 @@ Everything stays in your browser. There is no server, no analytics and no AI. Th
 | `alarms` | To check for forgotten tabs every 5 minutes |
 | `favicon` | To print the site's icon next to its obituary |
 
-Chrome may describe these as access to your browsing history. Tabituary does not run in incognito windows. The full [privacy policy](PRIVACY.md) lists everything it stores.
+Chrome may describe these as access to your browsing history. The Daily Tabituary does not run in incognito windows. The full [privacy policy](PRIVACY.md) lists everything it stores.
 
 ## Contributing
 
@@ -59,4 +59,4 @@ New jokes are the easiest contribution: add a line to the lists in [`obituaries.
 
 The code is under the [MIT License](LICENSE). The logo and the icons made from it are not covered by that license; all rights reserved. The Young Serif and Crimson Pro fonts are under the SIL Open Font License, included in [`assets/fonts`](assets/fonts).
 
-Tabituary is not affiliated with Google, YouTube, GitHub, Reddit, Amazon or Wikipedia.
+The Daily Tabituary is not affiliated with Google, YouTube, GitHub, Reddit, Amazon or Wikipedia.

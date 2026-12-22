@@ -71,7 +71,7 @@ function emptyStory(days) {
       el('p', { className: 'who' }, 'All tabs are accounted for. Our reporters are standing by, dressed in black.'),
       el('div', { className: 'story' },
         el('p', {}, `When a tab goes unvisited for ${plural(days, 'day')}, it will be closed and its obituary will run on this page.`),
-        el('p', {}, 'You can bring any of them back with its Resurrect button. To change the waiting period, click the Tabituary icon in the toolbar.'))),
+        el('p', {}, 'You can bring any of them back with its Resurrect button. To change the waiting period, click the Daily Tabituary icon in the toolbar.'))),
   ];
 }
 

@@ -1,5 +1,10 @@
 # Changes
 
+## 1.0.1 (2026-12-22)
+
+- Renamed from Tabituary to The Daily Tabituary, because an unrelated Chrome extension named Tabituary already existed. The GitHub repository was renamed too; GitHub redirects the old address.
+- No change in behaviour. Data from 1.0.0 is kept when the files are replaced in the same folder.
+
 ## 1.0.0 (2026-12-22)
 
 - First version: tab tracking, burial after 3 unvisited days (1 to 365), The Daily Tabituary, popup, image export.
@@ -14,8 +19,8 @@
 
 ## Next Planned Milestone
 
-- Submit to Microsoft Edge Add-ons and the Chrome Web Store, then link the stores in the README.
-- Share it after a store has approved it.
+- Once Microsoft Edge Add-ons lists it, link it in the README and in the share posts, then share it.
+- Edge is the only store. The owner decided against the Chrome Web Store (2026-12-22); Chrome users install from the GitHub release.
 
 ## Install locally
 
