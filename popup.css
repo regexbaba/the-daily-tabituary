@@ -1,0 +1,17 @@
+body.paper { width: 320px; padding: 18px 20px 16px; font-size: 17px; line-height: 1.35; }
+header { display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: center; padding-bottom: 14px; }
+h1 { font-size: 27px; line-height: 1.05; letter-spacing: -.01em; }
+
+.toll { display: flex; align-items: baseline; gap: 10px; padding: 10px 0 12px; font-size: 20px; }
+.toll b { font: 400 52px/1 var(--display); color: var(--rose); font-variant-numeric: lining-nums; }
+#open { width: 100%; }
+
+form { display: grid; grid-template-columns: 1fr auto; gap: 4px 14px; align-items: center; margin-top: 18px; padding-top: 14px; border-top: var(--thin) solid var(--ink); }
+.stepper { display: flex; border: var(--thin) solid var(--ink); border-radius: var(--corner); background: var(--white); }
+.stepper button { width: 32px; height: 36px; padding: 7px; border: 0; background: none; color: var(--ink); cursor: pointer; border-radius: 6px; }
+.stepper button:hover:not(:disabled) { background: var(--stone); }
+.stepper button:disabled { opacity: .3; cursor: default; }
+.stepper svg { display: block; width: 100%; fill: none; stroke: currentColor; stroke-width: 4; stroke-linecap: round; }
+.stepper input { width: 42px; border: 0; padding: 0; background: none; color: inherit; text-align: center; font: 400 19px/1 var(--display); font-variant-numeric: lining-nums; appearance: textfield; border-radius: 4px; }
+.stepper input::-webkit-inner-spin-button { appearance: none; }
+#saved { grid-column: 1 / -1; font-size: 16px; font-style: italic; color: var(--ink-soft); }

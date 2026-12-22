@@ -1,0 +1,63 @@
+/* Colours measured from logo.png. Everything else is a mix of these four. */
+:root {
+  --ink: #1d1d1c;
+  --stone: #f2ead6;
+  --rose: #a8292f;
+  --white: #ffffff;
+
+  --paper: color-mix(in srgb, var(--stone) 48%, var(--white));
+  --ink-soft: color-mix(in srgb, var(--ink) 76%, var(--stone));
+  --rule: color-mix(in srgb, var(--ink) 34%, var(--stone));
+  --rose-deep: color-mix(in srgb, var(--rose) 80%, var(--ink));
+
+  /* The logo's outer line is twice its inner line. So are ours. */
+  --thick: 4px;
+  --thin: 2px;
+  /* Rounded, never quite even, like the base of the stone. */
+  --corner: 9px 7px 10px 8px;
+
+  --display: 'Young Serif', Georgia, serif;
+  --text: 'Crimson Pro', Georgia, serif;
+}
+
+@font-face { font-family: 'Young Serif'; src: url('assets/fonts/YoungSerif-Regular.ttf'); }
+@font-face { font-family: 'Crimson Pro'; src: url('assets/fonts/CrimsonPro-Regular.ttf'); }
+@font-face { font-family: 'Crimson Pro'; src: url('assets/fonts/CrimsonPro-Italic.ttf'); font-style: italic; }
+@font-face { font-family: 'Crimson Pro'; src: url('assets/fonts/CrimsonPro-Bold.ttf'); font-weight: 700; }
+
+*, *::before, *::after { box-sizing: border-box; }
+body, h1, h2, h3, p, dl, dd { margin: 0; }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; text-wrap: balance; }
+[hidden] { display: none !important; }
+
+.paper {
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 19px/1.45 var(--text);
+  font-variant-numeric: lining-nums;
+}
+
+.double-rule { border-top: var(--thick) solid var(--ink); border-radius: 3px; }
+.double-rule::after {
+  content: ''; display: block; margin-top: 4px;
+  border-top: var(--thin) solid var(--ink); border-radius: 2px;
+}
+
+.button {
+  font: 400 16px/1.2 var(--display);
+  padding: 10px 18px 11px;
+  color: var(--paper);
+  background: var(--ink);
+  border: var(--thin) solid var(--ink);
+  border-radius: var(--corner);
+  cursor: pointer;
+}
+.button:hover { background: var(--paper); color: var(--ink); }
+.button:active { transform: translateY(1px); }
+.button:disabled { opacity: .55; cursor: default; }
+.button.rose { background: var(--rose); border-color: var(--rose); color: var(--white); }
+.button.rose:hover { background: var(--rose-deep); border-color: var(--rose-deep); }
+.button.outline { background: transparent; border-color: var(--rose); color: var(--rose); font-size: 15px; padding: 6px 13px 7px; }
+.button.outline:hover { background: var(--rose); color: var(--white); }
+
+:focus-visible { outline: 3px solid var(--rose); outline-offset: 3px; }

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Tabituary</title>
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body class="paper">
+  <header>
+    <img src="assets/logo-mark.png" alt="" width="92" height="92">
+    <h1>The Daily Tabituary</h1>
+  </header>
+  <div class="double-rule"></div>
+  <p class="toll"><b id="count">0</b> <span id="count-label">deaths today</span></p>
+  <button id="open" class="button" type="button">Open newspaper</button>
+  <form id="settings">
+    <label for="days">Days a tab can go unvisited</label>
+    <div class="stepper">
+      <button type="button" id="less" aria-label="One day less"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12"/></svg></button>
+      <input id="days" type="number" min="1" max="365" step="1" inputmode="numeric" aria-describedby="saved">
+      <button type="button" id="more" aria-label="One day more"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M10 4v12"/></svg></button>
+    </div>
+    <p id="saved" role="status"></p>
+  </form>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

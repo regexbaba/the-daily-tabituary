@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Daily Tabituary</title>
+  <link rel="icon" href="icons/icon32.png">
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="newspaper.css">
+</head>
+<body class="paper">
+  <main class="sheet">
+    <div id="front-page" class="front-page">
+      <header class="masthead">
+        <h1 aria-label="The Daily Tabituary">
+          <span aria-hidden="true">The Daily</span>
+          <img src="assets/logo-mark.png" alt="" width="176" height="176">
+          <span aria-hidden="true">Tabituary</span>
+        </h1>
+        <div class="double-rule"></div>
+        <div class="dateline">
+          <span id="issue"></span>
+          <span id="date"></span>
+          <span id="toll"></span>
+        </div>
+        <div class="thin-rule"></div>
+      </header>
+      <article id="lead" class="lead"></article>
+      <section id="columns" class="columns" aria-label="More obituaries"></section>
+    </div>
+    <div id="actions" class="actions">
+      <button id="save" class="button" type="button">Save front page as image</button>
+      <p id="status" role="status"></p>
+    </div>
+    <section id="archive" class="archive" aria-label="Earlier departures"></section>
+  </main>
+  <script type="module" src="newspaper.js"></script>
+</body>
+</html>
