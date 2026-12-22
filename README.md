@@ -19,13 +19,13 @@ It never closes pinned tabs, tabs playing audio, or the active tab.
 
 ## Install
 
-Tabituary is not in the Chrome Web Store. To install it from here:
+Tabituary is not in the browser stores yet. To install it from here:
 
-1. Click **Code**, then **Download ZIP**, and unzip it somewhere permanent. Chrome runs the extension from that folder.
-2. Open `chrome://extensions` and turn on **Developer mode**.
+1. Download `tabituary-1.0.0.zip` from the [latest release](https://github.com/regexbaba/tabituary/releases/latest) and unzip it somewhere permanent. The browser runs the extension from that folder.
+2. Open `chrome://extensions` (or `edge://extensions`) and turn on **Developer mode**.
 3. Click **Load unpacked** and choose the unzipped folder that contains `manifest.json`.
 
-You need Chrome 120 or newer.
+You need Chrome or Edge 120 or newer.
 
 ## Good to know
 
@@ -47,7 +47,7 @@ Everything stays in your browser. There is no server, no analytics and no AI. Th
 | `alarms` | To check for forgotten tabs every 5 minutes |
 | `favicon` | To print the site's icon next to its obituary |
 
-Chrome may describe these as access to your browsing history. Tabituary does not run in incognito windows.
+Chrome may describe these as access to your browsing history. Tabituary does not run in incognito windows. The full [privacy policy](PRIVACY.md) lists everything it stores.
 
 ## Contributing
 
